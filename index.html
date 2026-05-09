@@ -1,14 +1,32 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Trading Bot</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <h1>YouTube Trading Bot</h1>
+        <p>Enter a YouTube live stream URL to begin.</p>
+        
+        <div class="input-group">
+            <input type="text" id="youtube-url" placeholder="https://www.youtube.com/watch?v=...">
+            <button id="start-analysis">Start Analysis</button>
+        </div>
+
+        <div class="stream-container">
+            <div id="video-container"></div>
+            <div id="chat-container"></div>
+        </div>
+
+        <div class="analysis-output">
+            <h2>Analysis Output</h2>
+            <div id="output-log"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
 </body>
 </html>
